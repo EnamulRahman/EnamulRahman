@@ -23,6 +23,9 @@ The same app on **ECS Fargate** with modular Terraform (VPC, ALB, ACM, Route 53,
 ### 🖥️ [Ops Desk](https://github.com/EnamulRahman/ops-desk) · [▶ Play it](https://enamulrahman.github.io/ops-desk/)
 An **on-call simulator** for DevOps engineers. Fix 18 Linux, Docker and Kubernetes incidents in a simulated terminal, graded on the state of the system rather than the commands you typed. Runs entirely in the browser, with tests that play every ticket through the real UI.
 
+### 🛰️ [Launch Desk](https://github.com/EnamulRahman/DevOps-Project-Simulator) · [▶ Play it](https://enamulrahman.github.io/DevOps-Project-Simulator/)
+A **whole-project DevOps simulator**: take a Next.js + SQLite app from a laptop to production on **AWS EKS** across 19 tickets in 6 sprints. Dockerfile → multi-stage non-root image, Terraform (S3 state, VPC, EKS, IRSA, Helm add-ons), GitHub Actions with Trivy and **OIDC**, a Helm chart deployed by **Argo CD**, then a hardening incident and a safe teardown. Work in a mock VS Code and terminal, graded on the state of the system, with a built-in supervisor who coaches instead of giving answers.
+
 ### 📱 [DevOps Scroll](https://github.com/EnamulRahman/doomscrolling-app-devops) · [▶ Try it](https://enamulrahman.github.io/doomscrolling-app-devops/)
 Learn DevOps by **doomscrolling**: an offline-first web app with 105 bite-sized lessons, hands-on ECS and EKS build labs, 280+ quiz questions and 47 interview scenarios.
 
